@@ -13,7 +13,7 @@
 [![License: MIT](https://img.shields.io/github/license/husain-saifee/kanso-vr?style=flat-square&color=76936A&labelColor=1E221E)](LICENSE)
 [![Last Commit](https://img.shields.io/github/last-commit/husain-saifee/kanso-vr?style=flat-square&color=76936A&labelColor=1E221E)](https://github.com/husain-saifee/kanso-vr/commits/main)
 [![Repo Size](https://img.shields.io/github/repo-size/husain-saifee/kanso-vr?style=flat-square&color=343A34&labelColor=1E221E)](https://github.com/husain-saifee/kanso-vr)
-[![Stars](https://img.shields.io/github/stars/husain-saifee/kanso-vr?style=flat-square&color=343A34&labelColor=1E221E)](https://github.com/husain-saifee/kanso-vr/stargazers)
+[![Stars](https://img.shields.io/github/stars/husain-saifee/kanso-vr?style=flat-square&color=343A34&labelColor=1E221E)](https://github.com/husain-saifee/kanso-vr)
 <br/>
 ![Unity 2022.3.40f1](https://img.shields.io/badge/Unity-2022.3.40f1_LTS-1E221E?style=flat-square&labelColor=141614)
 ![OpenXR 1.8.2](https://img.shields.io/badge/OpenXR-1.8.2-1E221E?style=flat-square&labelColor=141614)
