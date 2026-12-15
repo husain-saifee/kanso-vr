@@ -3,7 +3,6 @@ message: "If you use Kanso VR in clinical research, therapeutic practice, or sof
 authors:
   - family-names: Saifee
     given-names: Husain
-    orcid: "https://orcid.org/0000-0000-0000-0000"
 title: "Kanso VR: An Accessibility-First, OpenXR Exposure Therapy Platform"
 version: 1.0.0
 date-released: 2026-10-24

@@ -60,3 +60,42 @@ crashlytics-build.properties
 
 *.apk
 
+# Secrets, environment & credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+
+# Datasets & model weights
+*.csv
+*.tsv
+*.parquet
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+
+# Python & verification tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Temp files, Word locks & local report artifacts
+~$*
+temp_*.docx
+test_*.docx
+DePhobia_VR_Report_*.docx
+DePhobia_VR_Team_Review_Guide.pdf
+scripts/
+
+# Intermediate asset capture HTML
+docs/assets/_*.html
+
+

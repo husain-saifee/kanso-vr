@@ -1,0 +1,44 @@
+name: Bug Report
+description: Report a crash, scene bug, XR input issue, or audio regression in Kanso VR
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for helping keep Kanso VR calm, reliable, and safe.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected Area
+      options:
+        - Main Menu (Sanctuary)
+        - Enclosed Space (Claustrophobia)
+        - Rising Water (Aquaphobia)
+        - High Elevation (Acrophobia)
+        - Audio / Captions
+        - Static Verification CLI (tools/kanso_verify.py)
+    validations:
+      required: true
+  - type: input
+    id: runtime
+    attributes:
+      label: Runtime / Device
+      placeholder: "e.g., Meta Quest 3 (OpenXR 1.8.2), PCVR SteamVR, or Unity 2022.3.40f1 Desktop"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Launch Menu.unity
+        2. Select ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. Actual Behavior
+    validations:
+      required: true

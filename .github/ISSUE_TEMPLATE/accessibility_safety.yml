@@ -1,0 +1,29 @@
+name: Accessibility or Patient-Safety Concern
+description: Report a WCAG contrast issue, vestibular discomfort, startle stimulus, or exit-flow gap
+title: "[Safety / A11y]: "
+labels: ["accessibility", "safety"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Safety / Accessibility Category
+      options:
+        - Sudden audio spike or loop seam
+        - Punitive color / flashing visual
+        - Emergency Exit Beacon or Pause Menu reachability
+        - Seated mode / Recenter height calibration
+        - Captions / Contrast / Readability
+        - Boundary clamping (wall/water/altitude)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Describe the Issue & Impact
+      placeholder: Describe what happened and which simulation/control was affected.
+    validations:
+      required: true
+  - type: textarea
+    id: suggested_fix
+    attributes:
+      label: Suggested Remediation (Optional)
