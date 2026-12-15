@@ -20,12 +20,14 @@ Kanso VR is designed from the ground up for therapeutic use. Its users may be ex
 - **Auditory Comfort & Zero Arousal Spikes:** Car and truck horns, alarms, and harsh mechanical hums have been completely removed. Ambience is limited to soft, binaural harmonic tones (432 Hz) and gentle nature audio.
 
 ### 2.2 Vision & Color Accessibility
-- **Contrast Ratios (WCAG 2.2 AAA):**
-  - Primary Text (`#F4F3F8`) on Surface Panel (`#242338`): **14.8:1** (exceeds AAA requirement of 7:1).
-  - Subtitle Text (`#B6B3CE`) on Surface Panel (`#242338`): **7.2:1** (meets AAA requirement).
+- **Contrast Ratios (WCAG 2.2):**
+  - Primary Text (`#F3F5F2`) on Surface Panel (`#1E221E`): **14.70:1** (exceeds WCAG AAA 7:1).
+  - Primary Text (`#F3F5F2`) on Canvas Background (`#141614`): **16.59:1** (exceeds WCAG AAA 7:1).
+  - Secondary Text (`#9AA299`) on Surface Panel (`#1E221E`): **6.14:1** (exceeds WCAG AA 4.5:1; AAA large text).
+  - Active Sage Button Text (`#141614`) on Matcha Sage (`#76936A`): **5.33:1** (exceeds WCAG AA 4.5:1).
 - **Colorblind-Safe Design (Protanopia, Deuteranopia, Tritanopia):**
   - Information is **never conveyed by color alone**. State transitions always incorporate shape changes, clear textual labels, and size adjustments.
-  - Ban on Punitive Red: Red alert colors (`#FF0000`, `#B81D13`) and countdown yellow have been eradicated. Safe exits and notices use soft rose (`#D48D8D`).
+  - Ban on Punitive Red: Red alert colors (`#FF0000`, `#B81D13`) and countdown yellow have been eradicated. Safe exits and notices use Warm Umber Clay (`#AD6E60`).
 - **Adjustable Text & UI Scaling:** World-space canvases use a uniform scale of `0.0022` at `1.8m` viewing distance, calibrated for crisp subpixel font rendering on Quest 2/3 and PCVR headsets.
 
 ---
@@ -44,7 +46,7 @@ Kanso VR is designed from the ground up for therapeutic use. Its users may be ex
 
 ### 3.3 One-Handed & Dual-Handed Interaction
 - **One-Handed Operation:** All critical interaction flows (selecting simulations, pausing, recentering, triggering emergency exit) can be operated entirely with one hand (either left or right controller).
-- **Gaze-Dwell Fallback:** The In-World Emergency Beacon supports 2.0s hands-free gaze dwelling for users with severe motor limitations or tremor.
+- **Explicit Click Trigger (No Accidental Exit):** [`VREmergencyExitBeacon.cs`](Assets/Scripts/VR/VREmergencyExitBeacon.cs) spawns an unobstructed world-space *"Return to Menu"* slate that is strictly click/pointer-activated so looking around never triggers an unintended exit.
 
 ---
 
@@ -52,7 +54,7 @@ Kanso VR is designed from the ground up for therapeutic use. Its users may be ex
 
 ### 4.1 Locomotion & Turning
 - **Snap Turn by Default:** 45° snap turning is enabled by default to prevent optic flow disorientation. Angle is adjustable (15° to 90°). Smooth turning is strictly opt-in.
-- **Peripheral Tunneling Vignette (`VRComfortVignette.cs`):** Procedural FOV tunneling darkens peripheral vision during any forward locomotion or hoverboard vertical movement, eliminating vestibular mismatch.
+- **Clear Unobstructed Field of View (`VRComfortVignette.cs`):** Peripheral screen darkening is intentionally disabled so users retain full brightness and situational clarity during movement.
 - **Stationary Platform Grounding:** In Acrophobia, the hoverboard provides a stable, visible floor beneath the user's feet, maintaining an earth-bound frame of reference.
 
 ### 4.2 Reduced Motion Mode
@@ -77,13 +79,13 @@ Kanso VR is designed from the ground up for therapeutic use. Its users may be ex
 
 | Feature | Supported | Verification Method |
 | :--- | :--- | :--- |
-| **High Contrast (>7:1)** | Yes (14.8:1) | WebAIM Contrast Checker |
+| **High Contrast (>7:1)** | Yes (14.70:1 primary) | `tools/kanso_verify.py` WCAG luminance check |
 | **Subtitles / Captions** | Yes | `TherapyCaptionUI.cs` event listener |
-| **Colorblind-Safe Palettes**| Yes | SimDaltonism / Coblis Simulator pass |
-| **Seated Mode Calibration**| Yes | `VRPlayerRig.RecenterView()` seated offset |
-| **In-Session Recentering** | Yes | Controller Click / Pause menu |
-| **Snap Turning** | Yes | `VRPlayerRig.HandleTurning()` |
-| **Dynamic FOV Vignette** | Yes | `VRComfortVignette.cs` |
-| **Hands-Free Gaze Trigger** | Yes | `VREmergencyExitBeacon.cs` (2.0s dwell) |
+| **Colorblind-Safe Palettes**| Yes | Forest Mineral & Sage non-red palette (`ThemeTokens.cs`) |
+| **Seated Mode Calibration**| Yes | `VRPlayerRig.RecenterView()` seated offset (`+0.35m`) |
+| **In-Session Recentering** | Yes | Right Thumbstick Click / `R` key |
+| **Snap Turning** | Yes | `VRPlayerRig.HandleTurning()` (45° default) |
+| **Clear Unobstructed FOV** | Yes | `VRComfortVignette.cs` (vignette disabled for brightness) |
+| **Click-Activated Emergency Exit** | Yes | `VREmergencyExitBeacon.cs` (`EnsureBeaconInScene`) |
 | **Zero Sudden Loud Audio** | Yes | Audio asset audit & code review |
 | **Zero Flashing Stimuli** | Yes | Eliminating red strobe in `vrlook.cs` |

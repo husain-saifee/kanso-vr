@@ -28,8 +28,8 @@ All tokens deliver strict contrast compliance against their surfaces:
 [ Earth Charcoal Canvas: #141614 ]
    └── [ Elevated Surface Panel: #1E221E (96% opacity) ]
           ├── [ Lichen Border: #343A34 (65% opacity) ]
-          ├── [ Primary Typography: #F3F5F2 ] (Contrast: 14.2:1)
-          ├── [ Secondary Typography: #9AA299 ] (Contrast: 7.5:1)
+          ├── [ Primary Typography: #F3F5F2 ] (Contrast: 14.70:1)
+          ├── [ Secondary Typography: #9AA299 ] (Contrast: 6.14:1)
           ├── [ Matcha Sage Accent (Primary Action): #76936A ]
           ├── [ Gentle Exit Clay (Safe Return): #AD6E60 ]
           └── [ Inactive Surface / Preset Fill: #282D28 ]
@@ -42,8 +42,8 @@ All tokens deliver strict contrast compliance against their surfaces:
 | `SurfacePanel` | `#1E221E` | `(0.118, 0.133, 0.118, 0.96)` | World-space card and dialog container. |
 | `SurfaceBorder` | `#343A34` | `(0.204, 0.227, 0.204, 0.65)` | Soft structural boundary outline (1.5px). |
 | `SurfaceInactive`| `#282D28` | `(0.157, 0.176, 0.157, 0.90)` | Unselected tab and inactive preset fill. |
-| `TextPrimary` | `#F3F5F2` | `(0.953, 0.961, 0.949, 1.00)` | Headers, titles, and active button text. |
-| `TextSecondary` | `#9AA299` | `(0.604, 0.635, 0.600, 1.00)` | Descriptive instructions and metadata. |
+| `TextPrimary` | `#F3F5F2` | `(0.953, 0.961, 0.949, 1.00)` | Headers, titles, and active button text (14.70:1 on SurfacePanel). |
+| `TextSecondary` | `#9AA299` | `(0.604, 0.635, 0.600, 1.00)` | Descriptive instructions and metadata (6.14:1 on SurfacePanel). |
 | `TextMuted` | `#6C746B` | `(0.424, 0.455, 0.420, 1.00)` | Subtle footers, timestamps, and keys. |
 | `AccentSage` | `#76936A` | `(0.463, 0.576, 0.416, 1.00)` | Primary "Begin Session" CTA and active tab. |
 | `GentleExitClay` | `#AD6E60` | `(0.678, 0.431, 0.376, 1.00)` | Safe "Return to Menu" action (never red). |
